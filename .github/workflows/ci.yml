@@ -15,6 +15,6 @@ jobs:
       - name: Compile
         run: python -m compileall -q app x360sim t360 xenotest.py calibration/kit/importer.py
       - name: Calibration check
-        run: python xenotest.py --plain --calibration | grep "Status: MATCH"
+        run: 'python xenotest.py --plain --calibration | grep "Status: MATCH"'
       - name: Harness check
         run: python app/harness.py --cases data/cases.json
