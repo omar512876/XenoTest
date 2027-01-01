@@ -1,0 +1,56 @@
+{
+  "board": "jasper",
+  "display_name": "Jasper",
+  "form_factor": "phat",
+  "facts": {
+    "internal_storage": {
+      "value": "16MB NAND, or 256MB/512MB NAND on Arcade (combines system storage and Memory Unit)",
+      "source": "Wikipedia Xbox 360 technical specifications, Motherboards and Connectivity; XenonLibrary Jasper, https://web.archive.org/web/20250111012722/https://xenonlibrary.com/wiki/Jasper (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "usb_ports": {
+      "value": 3,
+      "source": "Wikipedia Xbox 360 technical specifications, Connectivity to accessories, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "network": {
+      "value": "10/100 Ethernet; no built-in Wi-Fi; optional USB wireless adapter",
+      "source": "Wikipedia Xbox 360 technical specifications, Networking and Connectivity to accessories, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "memory_mb": {
+      "value": 512,
+      "source": "Wikipedia Xbox 360 technical specifications; XenonLibrary Jasper specifications, https://web.archive.org/web/20250111012722/https://xenonlibrary.com/wiki/Jasper (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "wifi_builtin": {
+      "value": false,
+      "source": "Wikipedia Xbox 360 technical specifications, Networking, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "ethernet": {
+      "value": true,
+      "source": "Wikipedia Xbox 360 technical specifications, Networking, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "memory_card_slots": {
+      "value": 2,
+      "source": "Wikipedia Xbox 360 technical specifications, Connectivity to accessories, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "hdmi": {
+      "value": true,
+      "source": "Wikipedia Xbox 360 technical specifications, List of revisions; XenonLibrary Jasper, https://web.archive.org/web/20250111012722/https://xenonlibrary.com/wiki/Jasper (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "power_supply_w": {
+      "value": 150,
+      "source": "Wikipedia Xbox 360 technical specifications, List of revisions; XenonLibrary Jasper, https://web.archive.org/web/20250111012722/https://xenonlibrary.com/wiki/Jasper (accessed 2026-12-30)",
+      "confidence": "verified"
+    }
+  },
+  "quirks": [],
+  "kernels_tested": [],
+  "dashboards": [],
+  "notes": "Includes Jasper A0/A1 and the later Kronos-GPU boards; Arcade SKUs use onboard NAND for both system storage and the Memory Unit. How the kernel exposes that storage to plugins is UNKNOWN. No real user report/log has been collected for this profile yet: uncalibrated — simulated from documented facts only."
+}

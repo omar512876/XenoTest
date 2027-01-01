@@ -1,0 +1,341 @@
+{
+ "candidate": {
+  "packet": "d94b8fcc",
+  "xex": "d0b04a03",
+  "ships": "B"
+ },
+ "schema": {
+  "board": [
+   "corona",
+   "unknown"
+  ],
+  "exploit": [
+   "badavatar",
+   "unknown"
+  ],
+  "kernel": [
+   "exploitable",
+   "retail_locked",
+   "unknown"
+  ],
+  "dashboard": [
+   "unknown"
+  ],
+  "phone_descriptor": [
+   "RNDIS",
+   "NCM",
+   "ECM",
+   "composite",
+   "MTP"
+  ],
+  "install": [
+   "clean",
+   "missing_usbdsecpatch",
+   "guide_injection_gated",
+   "wrong_path",
+   "stale_files",
+   "partial_copy",
+   "unknown_step"
+  ],
+  "co_resident": [
+   "none",
+   "unknown"
+  ],
+  "expected": [
+   "pass",
+   "fail",
+   "unknown"
+  ],
+  "source": [
+   "reddit-user",
+   "synthetic-fixture",
+   "host-run"
+  ]
+ },
+ "cases": [
+  {
+   "id": "baseline-host-evidenced",
+   "title": "Healthy baseline, full Kai evidence packet",
+   "expected": "UNKNOWN",
+   "evidence": {
+    "evidence_level": "host",
+    "zip_hash": "d94b8fcc",
+    "xex_hash": "d0b04a03",
+    "stage": "speed",
+    "guide": "observed",
+    "phone_surface": "observed",
+    "console_surface": "not_touched",
+    "dashboard_surface": "observed",
+    "time": "2026-12-27T10:04+01:00",
+    "log_ref": "docs/simulator.md"
+   },
+   "profile": {
+    "board": "corona",
+    "exploit": "badavatar",
+    "kernel": "exploitable",
+    "dashboard": "unknown",
+    "phone_descriptor": "RNDIS",
+    "install": "clean",
+    "co_resident": "none",
+    "expected": "pass",
+    "source": "synthetic-fixture",
+    "phone_enumeration": "enumerates",
+    "throughput_kbps": 5000,
+    "settings_entry": true,
+    "forwarding": "ok",
+    "dashboard_exit_tested": true
+   }
+  },
+  {
+   "id": "baseline-synthetic",
+   "title": "Healthy baseline, synthetic only (never PASS)",
+   "expected": "UNKNOWN",
+   "evidence": {
+    "evidence_level": "synthetic",
+    "zip_hash": "d94b8fcc",
+    "xex_hash": "d0b04a03",
+    "stage": "speed",
+    "guide": "observed",
+    "phone_surface": "observed",
+    "console_surface": "not_touched",
+    "dashboard_surface": "observed",
+    "time": "2026-12-27T10:04+01:00",
+    "log_ref": "docs/simulator.md"
+   },
+   "profile": {
+    "board": "corona",
+    "exploit": "badavatar",
+    "kernel": "exploitable",
+    "dashboard": "unknown",
+    "phone_descriptor": "RNDIS",
+    "install": "clean",
+    "co_resident": "none",
+    "expected": "pass",
+    "source": "synthetic-fixture",
+    "phone_enumeration": "enumerates",
+    "throughput_kbps": 5000,
+    "settings_entry": true,
+    "forwarding": "ok",
+    "dashboard_exit_tested": true
+   }
+  },
+  {
+   "id": "glum-tecno-stuck",
+   "title": "Glum Tecno Camon 40 Slim stuck starting",
+   "expected": "UNKNOWN",
+   "evidence": {
+    "evidence_level": "user"
+   },
+   "required_evidence": [
+    "android_version",
+    "tethering_mode",
+    "enumeration_log"
+   ],
+   "profile": {
+    "board": "unknown",
+    "exploit": "unknown",
+    "kernel": "exploitable",
+    "dashboard": "unknown",
+    "phone_descriptor": "composite",
+    "install": "clean",
+    "co_resident": "none",
+    "expected": "pass",
+    "source": "reddit-user",
+    "phone_enumeration": "stuck_starting"
+   }
+  },
+  {
+   "id": "renenooll-no-panel",
+   "title": "Renenooll no panel",
+   "expected": "UNKNOWN",
+   "evidence": {
+    "evidence_level": "user"
+   },
+   "required_evidence": [
+    "device_build"
+   ],
+   "profile": {
+    "board": "unknown",
+    "exploit": "unknown",
+    "kernel": "exploitable",
+    "dashboard": "unknown",
+    "phone_descriptor": "RNDIS",
+    "install": "clean",
+    "co_resident": "none",
+    "expected": "pass",
+    "source": "reddit-user",
+    "phone_enumeration": "no_panel"
+   }
+  },
+  {
+   "id": "regular-corona-speed",
+   "title": "Regular Corona/BadAvatar S21 ~100kbps no settings",
+   "expected": "UNKNOWN",
+   "evidence": {
+    "evidence_level": "user"
+   },
+   "required_evidence": [
+    "speed_test_raw",
+    "android_builds",
+    "mtu_negotiation"
+   ],
+   "profile": {
+    "board": "corona",
+    "exploit": "badavatar",
+    "kernel": "exploitable",
+    "dashboard": "unknown",
+    "phone_descriptor": "RNDIS",
+    "install": "guide_injection_gated",
+    "co_resident": "none",
+    "expected": "pass",
+    "source": "reddit-user",
+    "phone_enumeration": "enumerates",
+    "throughput_kbps": 100,
+    "settings_entry": false
+   }
+  },
+  {
+   "id": "wild-dashboard-exit",
+   "title": "Wild dashboard-exit black/red-ring (own gate)",
+   "expected": "UNKNOWN",
+   "evidence": {
+    "evidence_level": "user"
+   },
+   "required_evidence": [
+    "candidate_build",
+    "repro_steps"
+   ],
+   "profile": {
+    "board": "corona",
+    "exploit": "badavatar",
+    "kernel": "exploitable",
+    "dashboard": "unknown",
+    "phone_descriptor": "RNDIS",
+    "install": "clean",
+    "co_resident": "none",
+    "expected": "pass",
+    "source": "reddit-user",
+    "event": "dashboard_exit_black_redring"
+   }
+  },
+  {
+   "id": "jasper-poco",
+   "title": "Jasper/Poco not working",
+   "expected": "UNKNOWN",
+   "evidence": {
+    "evidence_level": "user"
+   },
+   "required_evidence": [
+    "symptom_class",
+    "device_build"
+   ],
+   "profile": {
+    "board": "unknown",
+    "exploit": "unknown",
+    "kernel": "exploitable",
+    "dashboard": "unknown",
+    "phone_descriptor": "RNDIS",
+    "install": "clean",
+    "co_resident": "none",
+    "expected": "pass",
+    "source": "reddit-user"
+   }
+  },
+  {
+   "id": "ameen-poco-after-boot",
+   "title": "Ameen/Poco after boot",
+   "expected": "UNKNOWN",
+   "evidence": {
+    "evidence_level": "user"
+   },
+   "required_evidence": [
+    "timing_trace"
+   ],
+   "profile": {
+    "board": "corona",
+    "exploit": "badavatar",
+    "kernel": "exploitable",
+    "dashboard": "unknown",
+    "phone_descriptor": "RNDIS",
+    "install": "clean",
+    "co_resident": "none",
+    "expected": "pass",
+    "source": "reddit-user",
+    "phone_enumeration": "after_boot"
+   }
+  },
+  {
+   "id": "usbdsecpatch-missing",
+   "title": "UsbdSecPatch missing",
+   "expected": "UNKNOWN",
+   "evidence": {
+    "evidence_level": "user"
+   },
+   "required_evidence": [
+    "install_log",
+    "version_check"
+   ],
+   "profile": {
+    "board": "corona",
+    "exploit": "badavatar",
+    "kernel": "exploitable",
+    "dashboard": "unknown",
+    "phone_descriptor": "RNDIS",
+    "install": "missing_usbdsecpatch",
+    "co_resident": "none",
+    "expected": "pass",
+    "source": "reddit-user"
+   }
+  },
+  {
+   "id": "install-confusion",
+   "title": "Install confusion",
+   "expected": "UNKNOWN",
+   "evidence": {
+    "evidence_level": "user"
+   },
+   "required_evidence": [
+    "failing_step"
+   ],
+   "profile": {
+    "board": "corona",
+    "exploit": "badavatar",
+    "kernel": "exploitable",
+    "dashboard": "unknown",
+    "phone_descriptor": "RNDIS",
+    "install": "unknown_step",
+    "co_resident": "none",
+    "expected": "pass",
+    "source": "reddit-user"
+   }
+  },
+  {
+   "id": "invalid-mtp-clean",
+   "title": "Invalid combo: MTP-only + clean tethering claim",
+   "expected": "INVALID",
+   "evidence": {
+    "evidence_level": "host",
+    "zip_hash": "d94b8fcc",
+    "xex_hash": "d0b04a03",
+    "stage": "speed",
+    "guide": "observed",
+    "phone_surface": "observed",
+    "console_surface": "not_touched",
+    "dashboard_surface": "observed",
+    "time": "2026-12-27T10:04+01:00",
+    "log_ref": "docs/simulator.md"
+   },
+   "profile": {
+    "board": "corona",
+    "exploit": "badavatar",
+    "kernel": "exploitable",
+    "dashboard": "unknown",
+    "phone_descriptor": "MTP",
+    "install": "clean",
+    "co_resident": "none",
+    "expected": "pass",
+    "source": "synthetic-fixture"
+   }
+  }
+ ]
+}

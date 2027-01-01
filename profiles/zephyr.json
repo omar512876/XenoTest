@@ -1,0 +1,56 @@
+{
+  "board": "zephyr",
+  "display_name": "Zephyr",
+  "form_factor": "phat",
+  "facts": {
+    "internal_storage": {
+      "value": "16MB NAND (retail; 64MB dev)",
+      "source": "XenonLibrary Zephyr, https://web.archive.org/web/2025id_/https://xenonlibrary.com/wiki/Zephyr (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "usb_ports": {
+      "value": 3,
+      "source": "Wikipedia Xbox 360 technical specifications, Connectivity to accessories, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "network": {
+      "value": "10/100 Ethernet; no built-in Wi-Fi; optional USB wireless adapter",
+      "source": "Wikipedia Xbox 360 technical specifications, Networking and Connectivity to accessories, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "memory_mb": {
+      "value": 512,
+      "source": "Wikipedia Xbox 360 technical specifications; XenonLibrary Zephyr specifications, https://web.archive.org/web/2025id_/https://xenonlibrary.com/wiki/Zephyr (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "wifi_builtin": {
+      "value": false,
+      "source": "Wikipedia Xbox 360 technical specifications, Networking, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "ethernet": {
+      "value": true,
+      "source": "Wikipedia Xbox 360 technical specifications, Networking, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "memory_card_slots": {
+      "value": 2,
+      "source": "Wikipedia Xbox 360 technical specifications, Connectivity to accessories, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "hdmi": {
+      "value": true,
+      "source": "Wikipedia Xbox 360 technical specifications, List of revisions; XenonLibrary Zephyr, https://web.archive.org/web/2025id_/https://xenonlibrary.com/wiki/Zephyr (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "power_supply_w": {
+      "value": 203,
+      "source": "Wikipedia Xbox 360 technical specifications, List of revisions; XenonLibrary Zephyr, https://web.archive.org/web/2025id_/https://xenonlibrary.com/wiki/Zephyr (accessed 2026-12-30)",
+      "confidence": "verified"
+    }
+  },
+  "quirks": [],
+  "kernels_tested": [],
+  "dashboards": [],
+  "notes": "Original-format phat board: 90nm CPU, 90nm Y1/Y2/Rhea GPU variants (Zephyr A/B/C), HDMI via HANA replacing ANA, 203W supply, 16MB NAND. Introduced-date sources differ by several months, so dates are reported only in the sources. Plugin-visible storage paths, USB timing/power and dashboard-exit behaviour are not sourced and stay UNKNOWN. No real user report/log has been collected: uncalibrated — simulated from documented facts only."
+}

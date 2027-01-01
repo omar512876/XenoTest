@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "scenarios": [
+    {
+      "id": "wifi_without_adapter_required",
+      "title": "Plugin expects built-in Wi-Fi with no USB wireless adapter",
+      "origin": "board-differential",
+      "boundary": "network",
+      "checks": [
+        {
+          "type": "require_builtin_wifi",
+          "value": true
+        }
+      ],
+      "faults": []
+    },
+    {
+      "id": "four_usb_ports_required",
+      "title": "Plugin needs four simultaneous USB ports",
+      "origin": "board-differential",
+      "boundary": "usb",
+      "checks": [
+        {
+          "type": "min_usb_ports",
+          "value": 4
+        }
+      ],
+      "faults": []
+    },
+    {
+      "id": "wired_ethernet_baseline",
+      "title": "Plugin uses wired Ethernet",
+      "origin": "board-differential",
+      "boundary": "network",
+      "checks": [
+        {
+          "type": "require_wired_ethernet",
+          "value": true
+        }
+      ],
+      "faults": []
+    },
+    {
+      "id": "usb_wifi_adapter_present",
+      "title": "Plugin uses a USB Wi-Fi adapter",
+      "origin": "board-differential",
+      "boundary": "network",
+      "checks": [
+        {
+          "type": "require_wifi_interface",
+          "value": true
+        }
+      ],
+      "provision": {
+        "usb_wifi_adapter": true
+      },
+      "faults": []
+    },
+    {
+      "id": "internal_wifi_disabled_by_usb_adapter",
+      "title": "Internal Wi-Fi interface is disabled when a USB Wi-Fi adapter is attached",
+      "origin": "board-differential",
+      "boundary": "network",
+      "checks": [
+        {
+          "type": "check_internal_wifi_disabled_by_usb"
+        }
+      ],
+      "provision": {
+        "usb_wifi_adapter": true
+      },
+      "faults": []
+    },
+    {
+      "id": "onboard_storage_min_256mb",
+      "title": "Plugin expects at least 256MB of onboard user storage",
+      "origin": "board-differential",
+      "boundary": "storage",
+      "checks": [
+        {
+          "type": "min_onboard_user_storage_mb",
+          "value": 256
+        }
+      ],
+      "faults": []
+    },
+    {
+      "id": "dashboard_exit_clean_x3",
+      "title": "Plugin expects three clean dashboard exits",
+      "origin": "board-differential",
+      "boundary": "lifecycle",
+      "checks": [
+        {
+          "type": "require_dashboard_exits",
+          "value": 3
+        }
+      ],
+      "faults": []
+    },
+    {
+      "id": "seeded_falcon_only_phat_expectation",
+      "title": "Seeded test plugin assumes Falcon-style front panel: no built-in Wi-Fi and two Memory Unit slots",
+      "origin": "seeded-falcon-only-fault",
+      "boundary": "network",
+      "seeded": true,
+      "checks": [
+        {
+          "type": "require_builtin_wifi",
+          "value": false
+        },
+        {
+          "type": "min_memory_card_slots",
+          "value": 2
+        }
+      ],
+      "faults": []
+    },
+    {
+      "id": "usb_device_present",
+      "title": "USB device is present for the plugin",
+      "origin": "fault-injection",
+      "boundary": "usb",
+      "checks": [
+        {
+          "type": "usb_device_present",
+          "value": true
+        }
+      ],
+      "faults": [
+        "device_absent"
+      ]
+    },
+    {
+      "id": "usb_device_removed_mid_run",
+      "title": "USB device stays present after enumeration instead of being removed mid-run",
+      "origin": "fault-injection",
+      "boundary": "usb",
+      "checks": [
+        {
+          "type": "usb_device_remains_present",
+          "value": true
+        }
+      ],
+      "faults": [
+        "device_removed_mid_run"
+      ]
+    },
+    {
+      "id": "usb_enumeration_within_budget",
+      "title": "USB enumeration finishes within a simulated timing budget",
+      "origin": "fault-injection",
+      "boundary": "timing",
+      "checks": [
+        {
+          "type": "enumeration_within_ms",
+          "value": 500
+        }
+      ],
+      "faults": [
+        "slow_enumeration"
+      ]
+    },
+    {
+      "id": "dhcp_lease_on_ethernet",
+      "title": "Wired Ethernet obtains a DHCP lease when a DHCP offer is available",
+      "origin": "fault-injection",
+      "boundary": "network",
+      "checks": [
+        {
+          "type": "dhcp_lease_acquired",
+          "value": true
+        }
+      ],
+      "faults": [
+        "no_dhcp_offer"
+      ]
+    },
+    {
+      "id": "storage_write_baseline",
+      "title": "Plugin can obtain a writable storage boundary",
+      "origin": "fault-injection",
+      "boundary": "storage",
+      "checks": [
+        {
+          "type": "storage_accepts_writes",
+          "value": true
+        }
+      ],
+      "faults": [
+        "storage_read_only"
+      ]
+    },
+    {
+      "id": "storage_free_space_baseline",
+      "title": "Plugin sees at least 64 MB free on the simulated storage boundary",
+      "origin": "fault-injection",
+      "boundary": "storage",
+      "checks": [
+        {
+          "type": "min_storage_free_mb",
+          "value": 64
+        }
+      ],
+      "faults": [
+        "storage_full"
+      ]
+    },
+    {
+      "id": "dashboard_exit_while_busy",
+      "title": "Plugin survives a dashboard exit while it is busy",
+      "origin": "fault-injection",
+      "boundary": "lifecycle",
+      "checks": [
+        {
+          "type": "dashboard_exit_during_activity_clean",
+          "value": true
+        }
+      ],
+      "faults": [
+        "dashboard_exit_during_activity"
+      ]
+    },
+    {
+      "id": "repeated_load_unload_baseline",
+      "title": "Plugin survives repeated load/unload cycles",
+      "origin": "fault-injection",
+      "boundary": "lifecycle",
+      "checks": [
+        {
+          "type": "repeated_load_unload_stable",
+          "value": true
+        }
+      ],
+      "faults": [
+        "repeated_load_unload"
+      ]
+    }
+  ]
+}

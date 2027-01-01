@@ -1,0 +1,22 @@
+{
+  "schema": "x360sim-console-summary-v1",
+  "provenance": "Summary of the recorded Falcon console case. No run log, dashboard-exit logs, hashes, or timestamps were supplied.",
+  "source": "Recorded Falcon console case",
+  "case": {
+    "id": "falcon-recorded-summary",
+    "title": "Recorded Falcon console case summary",
+    "board": "falcon",
+    "kernel_version": "2.0.17559.0",
+    "mod": "PeerSlop",
+    "dashboard": "Aurora",
+    "dashboard_exits": {
+      "ok": 3,
+      "total": 3
+    },
+    "transfer": {
+      "method": "ftp",
+      "medium": "ethernet",
+      "throughput_kbps": 2645
+    }
+  }
+}

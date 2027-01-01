@@ -1,0 +1,58 @@
+{
+  "board": "winchester",
+  "display_name": "Winchester",
+  "form_factor": "e",
+  "facts": {
+    "internal_storage": {
+      "value": "16MB NAND or 4GB eMMC (SK Hynix H26M31001HPR); Xbox 360 E SKUs use a 250/500GB HDD or 4GB Memory Unit",
+      "source": "Wikipedia Xbox 360 technical specifications, List of revisions; XenonLibrary Winchester, https://web.archive.org/web/2025id_/https://xenonlibrary.com/wiki/Winchester; XenonLibrary Xbox 360, https://web.archive.org/web/2025id_/https://xenonlibrary.com/wiki/Xbox_360 (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "usb_ports": {
+      "value": 4,
+      "source": "Wikipedia Xbox 360 technical specifications, Connectivity to accessories (Xbox 360 E), https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "network": {
+      "value": "10/100 Ethernet; built-in 802.11b/g/n 2.4GHz Wi-Fi; attaching a USB wireless adapter disables the internal adapter",
+      "source": "Wikipedia Xbox 360 technical specifications, Networking; XenonLibrary Xbox 360 (Xbox 360 E: HDMI, built-in WiFi), https://web.archive.org/web/2025id_/https://xenonlibrary.com/wiki/Xbox_360 (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "memory_mb": {
+      "value": 512,
+      "source": "Wikipedia Xbox 360 technical specifications; XenonLibrary Winchester specifications, https://web.archive.org/web/2025id_/https://xenonlibrary.com/wiki/Winchester (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "wifi_builtin": {
+      "value": true,
+      "source": "Wikipedia Xbox 360 technical specifications, Networking; XenonLibrary Xbox 360 (Xbox 360 E: HDMI, built-in WiFi), https://web.archive.org/web/2025id_/https://xenonlibrary.com/wiki/Xbox_360 (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "ethernet": {
+      "value": true,
+      "source": "Wikipedia Xbox 360 technical specifications, Networking, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "memory_card_slots": {
+      "value": null,
+      "source": null,
+      "confidence": "unknown"
+    },
+    "hdmi": {
+      "value": true,
+      "source": "Wikipedia Xbox 360 technical specifications, List of revisions; XenonLibrary Winchester, https://web.archive.org/web/2025id_/https://xenonlibrary.com/wiki/Winchester (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "power_supply_w": {
+      "value": 120,
+      "source": "Wikipedia Xbox 360 technical specifications, List of revisions; XenonLibrary Winchester, https://web.archive.org/web/2025id_/https://xenonlibrary.com/wiki/Winchester (accessed 2026-12-30)",
+      "confidence": "verified"
+    }
+  },
+  "quirks": [
+    "s_e_usb_wifi_disables_internal"
+  ],
+  "kernels_tested": [],
+  "dashboards": [],
+  "notes": "Xbox 360 E board: 32nm Oban CGPU with eDRAM on-die, 120W supply, HDMI plus composite, 4 USB ports, built-in 2.4GHz Wi-Fi disabled by a USB wireless adapter, 16MB NAND or 4GB eMMC. The consulted sources in the sources do not state how many Memory Unit card slots Winchester has, so memory_card_slots is deliberately unknown and checks depending on it stay UNKNOWN. Plugin-visible storage paths, USB timing/power and dashboard-exit behaviour stay UNKNOWN. No real user report/log has been collected: uncalibrated — simulated from documented facts only."
+}

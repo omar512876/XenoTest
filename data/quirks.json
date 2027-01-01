@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "quirks": [
+    {
+      "id": "s_e_usb_wifi_disables_internal",
+      "description": "On Xbox 360 S/E consoles (Trinity, Corona and Winchester profiles), connecting a USB wireless adapter disables the internal wireless adapter.",
+      "affected_boards": [
+        "trinity",
+        "corona",
+        "winchester"
+      ],
+      "boundary": "network",
+      "behaviour": "When a USB Wi-Fi adapter is attached, the simulated internal Wi-Fi interface is removed; only the USB adapter's Wi-Fi interface remains.",
+      "handler": "usb_wifi_disables_internal",
+      "source": "Wikipedia Xbox 360 technical specifications, Networking: https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30); XenonLibrary Trinity, https://web.archive.org/web/20250115025543/https://xenonlibrary.com/wiki/Trinity (accessed 2026-12-30)",
+      "confidence": "documented",
+      "evidence": null
+    }
+  ]
+}

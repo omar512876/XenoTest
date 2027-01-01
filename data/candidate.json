@@ -1,0 +1,9 @@
+{
+  "packet_sha256": null,
+  "xex_sha256": null,
+  "current": false,
+  "speed_floor_kbps": 1000,
+  "speed_floor_basis": "ASSUMPTION, not a measured or agreed requirement",
+  "min_dashboard_exits": 3,
+  "superseded": [{"packet_prefix": "d94b8fcc", "xex_prefix": "d0b04a03", "ships": "B"}]
+}

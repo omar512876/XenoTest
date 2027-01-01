@@ -1,0 +1,1 @@
+{"schema_version":1,"required":["schema_version","board","kernel","softmod","dashboard","candidate_sha256","evidence_level","timestamps","log_hashes","missing"],"evidence_levels":["user-reported","console-log","host-sim"],"statuses":["UNKNOWN","PASS","FAIL"]}

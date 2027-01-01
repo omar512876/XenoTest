@@ -1,0 +1,40 @@
+{
+  "_help": {
+    "evidence_level": "host, sim, synthetic, user or console (only console can PASS)",
+    "stage": "install, enumerate, panel, settings, forwarding, speed or dashboard_exit",
+    "guide / *_surface": "observed, not_touched or not_observed",
+    "time": "like 2026-12-29T14:30:00+01:00",
+    "board": "xenon, zephyr, falcon, jasper, trinity, corona, winchester or unknown",
+    "phone_enumeration": "enumerates, stuck_starting, no_panel or after_boot",
+    "throughput_kbps": "a number, no quotes",
+    "forwarding": "ok or broken",
+    "hashes and logs": "leave empty; record.py fills them"
+  },
+  "cases": [
+    {
+      "id": "my-console-1",
+      "title": "Fill in after a real console run",
+      "evidence": {
+        "evidence_level": null,
+        "zip_hash": null,
+        "xex_hash": null,
+        "stage": null,
+        "guide": null,
+        "phone_surface": null,
+        "console_surface": null,
+        "dashboard_surface": null,
+        "time": null,
+        "log_ref": null,
+        "log_sha256": null
+      },
+      "profile": {
+        "board": "unknown",
+        "source": "host-run",
+        "phone_enumeration": null,
+        "throughput_kbps": null,
+        "forwarding": null,
+        "dashboard_exits": []
+      }
+    }
+  ]
+}

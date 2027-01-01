@@ -1,0 +1,58 @@
+{
+  "board": "corona",
+  "display_name": "Corona",
+  "form_factor": "slim",
+  "facts": {
+    "internal_storage": {
+      "value": "16MB NAND, or 4GB Phison MMC (Hynix H27UBG8T2BTA + Phison PS7000); Memory Unit daughterboard/connector removed compared with Trinity",
+      "source": "Wikipedia Xbox 360 technical specifications, List of revisions and Motherboards; XenonLibrary Corona, https://web.archive.org/web/20241227063852id_/https://xenonlibrary.com/wiki/Corona (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "usb_ports": {
+      "value": 5,
+      "source": "Wikipedia Xbox 360 technical specifications, Connectivity to accessories (Xbox 360 S), https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "network": {
+      "value": "10/100 Ethernet; built-in 802.11b/g/n 2.4GHz Wi-Fi; attaching a USB wireless adapter disables the internal adapter",
+      "source": "Wikipedia Xbox 360 technical specifications, Networking; XenonLibrary Xbox 360 S/E, https://web.archive.org/web/2025id_/https://xenonlibrary.com/wiki/Xbox_360 (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "memory_mb": {
+      "value": 512,
+      "source": "Wikipedia Xbox 360 technical specifications; XenonLibrary Corona specifications, https://web.archive.org/web/20241227063852id_/https://xenonlibrary.com/wiki/Corona (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "wifi_builtin": {
+      "value": true,
+      "source": "Wikipedia Xbox 360 technical specifications, Networking; XenonLibrary Xbox 360 S/E, https://web.archive.org/web/2025id_/https://xenonlibrary.com/wiki/Xbox_360 (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "ethernet": {
+      "value": true,
+      "source": "Wikipedia Xbox 360 technical specifications, Networking, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "memory_card_slots": {
+      "value": 0,
+      "source": "Wikipedia Xbox 360 technical specifications, Connectivity to accessories; XenonLibrary Corona (Memory Unit daughterboard/connector removed), https://web.archive.org/web/20241227063852id_/https://xenonlibrary.com/wiki/Corona (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "hdmi": {
+      "value": true,
+      "source": "Wikipedia Xbox 360 technical specifications, List of revisions; XenonLibrary Corona, https://web.archive.org/web/20241227063852id_/https://xenonlibrary.com/wiki/Corona (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "power_supply_w": {
+      "value": 120,
+      "source": "Wikipedia Xbox 360 technical specifications, List of revisions; XenonLibrary Corona, https://web.archive.org/web/20241227063852id_/https://xenonlibrary.com/wiki/Corona (accessed 2026-12-30)",
+      "confidence": "verified"
+    }
+  },
+  "quirks": [
+    "s_e_usb_wifi_disables_internal"
+  ],
+  "kernels_tested": [],
+  "dashboards": [],
+  "notes": "Xbox 360 S board: 45nm Vejle CGPU with 65nm eDRAM, 120W supply, HDMI, 16MB NAND or 4GB Phison MMC; Memory Unit daughterboard/connector removed versus Trinity. Minor revisions Waitsburg (Xbox 360 S, eMMC) and Stingray (Xbox 360 E, 4 USB ports) are folded into this profile and documented rather than given separate profiles; sources: Wikipedia Xbox 360 technical specifications, List of revisions; XenonLibrary Corona (accessed 2026-12-30). Plugin-visible storage paths, USB timing/power and dashboard-exit behaviour are not sourced and stay UNKNOWN. No real user report/log has been collected: uncalibrated — simulated from documented facts only."
+}

@@ -1,0 +1,147 @@
+
+==============================================================================
+[2026-12-30T14:15:27+01:00] EXIT CYCLE 2 — pre-exit state (Aurora active)
+==============================================================================
+xbeinfo running (pre-exit) | cmd='xbeinfo running' banner='201- connected\r\n'
+    202- multiline response follows
+    timestamp=0x00000000 checksum=0x00000000
+    name="\Device\Harddisk0\Partition1\apps\aurora\Aurora.xex"
+    .
+getexecstate (pre-exit) | cmd='getexecstate' banner='201- connected\r\n'
+    200- start
+consolefeatures (pre-exit) | cmd='consolefeatures' banner='201- connected\r\n'
+    200- DEBUGGING
+systeminfo (pre-exit) | cmd='systeminfo' banner='201- connected\r\n'
+    202- multiline response follows
+    HDD=Enabled
+    Type=DevKit
+    Platform=Waternoose System=Falcon
+    BaseKrnl=2.0.1888.0 Krnl=2.0.17559.0 XDK=2.0.21076.11
+    .
+    module: name="xam.xex" base=0x815f0000 size=0x00610000 check=0x004a9c52 timestamp=0x5daa92a1 pdata=0x81653c00 psize=0x0001af38 dllthread=0x00000000 osize=0x005a0200
+    module: name="launch.xex" base=0x91f00000 size=0x0002c000 check=0x0002f1ac timestamp=0x6ae1147b pdata=0x91f05800 psize=0x00000d20 dllthread=0x00000000 osize=0x00034000
+    module: name="AnyTether360.xex" base=0x91580000 size=0x000c1000 check=0x00000000 timestamp=0x00000000 pdata=0x00000000 psize=0x00000000 thread=0x00000000 osize=0x000c1000
+    module: name="AutoDNS.xex" base=0x91d00000 size=0x00008000 check=0x0000cdc2 timestamp=0x6aa051b2 pdata=0x91d01000 psize=0x00000220 dllthread=0x00000000 osize=0x0000a200
+    module: name="xbdm.xex" base=0x91000000 size=0x0001f000 check=0x0001e0bb timestamp=0x4f59f205 pdata=0x91004c00 psize=0x00000818 dllthread=0x00000000 osize=0x00021200
+    module: name="crossx.xex" base=0x91500000 size=0x00004000 check=0x00000000 timestamp=0x00000000 pdata=0x00000000 psize=0x00000000 thread=0x00000000 osize=0x00004000
+    module: name="Nova.xex" base=0x91a00000 size=0x000a5000 check=0x00000000 timestamp=0x5b2ebecb pdata=0x91a0fa00 psize=0x00004a90 dllthread=0x00000000 osize=0x000bb000
+    module: name="Aurora.xex" base=0x82000000 size=0x00bf0000 check=0x00c21ddf timestamp=0x618c3f6a pdata=0x821bde00 psize=0x000452e8 thread=0x00000000 osize=0x00d47e00
+nova GET /title (pre-exit) | GET /title status=200 error=None
+    {"path":"\\Device\\Harddisk0\\Partition1\\apps\\aurora\\Aurora.xex","titleid":"0x00000000","mediaid":"0x00000000","disc":{"current":0,"count":0},"tuver":0,"version":{"base":"0x00000000","current":"0x00000000"},"resolution":{"width":1280,"height":720}}
+nova GET /plugin (pre-exit) | GET /plugin status=200 error=None
+    {"version":{"number":{"major":0,"minor":7,"build":1622,"type":2},"api":3},"path":{"root":"\\Device\\Harddisk0\\Partition1\\apps\\aurora\\Plugins","user":"\\Device\\Harddisk0\\Partition1\\apps\\aurora\\Plugins\\UserData","web":"\\Device\\Harddisk0\\Partition1\\apps\\aurora\\Plugins\\WebRoot","launcher":"\\Device\\Harddisk0\\Partition1\\apps\\aurora\\Aurora.xex"},"features":{"multidisc":1,"trainers":0,"systemlink":1,"gamepad":1,"achievements":1,"threads":1,"httpdaemon":1,"debugger":1,"network":0}}
+plugin alive via XBDM getfile (pre-exit): {'heartbeat': 2320, 'present': 0, 'ns_stage': 2, 'ns_state': 3, 'active': 0, 'verified': 0, 'reverted': 0} sha256=ac68238897e5796995f0a639de1db10014f7a34824f182e0409ad740129dadf5
+plugin status via XBDM getfile (pre-exit): boot_id=273457760 uptime_s=597 state=no_phone stage=2 forwarding_active=0
+DashLaunch icrash.log before exit: ok=True bytes=2256 sha256=c9fd10ed874834ce22325b3ad493b69eae5f893e2b965a1be1721bc47e5c4643
+launch.ini before exit: ok=True sha256=f1339af86c457413adb025dc468ef1af3a27aa6ba16fe91e17fecd108af4857d
+Aurora debug.log before exit (FTP RETR): ok=True bytes=44117 sha256=04f1f1d2dbbac00b6b9b7132fec20ee3066173a0ea9ad669fcb40301c2fe72b7 error=None info={'logger_initialized': '14:15:16.570', 'dash_version': {'time': '14:15:17.977', 'message': 'Dash version: 0.7b Rev1655'}, 'first_line': '14:15:16.533 Failed to load game:\\\\Plugins\\\\NetDbgDll.xex'}
+Aurora framebuffer before exit | screenshot ok bytes=3932160 1280x720 raw_sha256=d205cde397b56fb7221d5065d763ef9e5459d116f09d019f30a28bd70de04f74 png=cycle2_aurora_before.png png_sha256=029155ce6f777f067656adebe33d293c86721f2bdaa1662d06eb01236da96e23
+    header: pitch=0x00001400 width=0x00000500 height=0x000002d0 format=0x18280186 offsetx=0x00000000 offsety=0x00000000, framebuffersize=0x003c0000 sw=0x00000780 sh=0x00000438 colorspace=0x0
+    stats: pixels=921600 unique_colors=1525 non_black_ratio=0.9892 mean_luma=73.77 top=[{'argb': '0xff444444', 'pixels': 856387}, {'argb': '0xff33e4a8', 'pixels': 25425}, {'argb': '0x00000000', 'pixels': 9878}, {'argb': '0xffffffff', 'pixels': 5952}, {'argb': '0xffaaaaaa', 'pixels': 533}]
+
+==============================================================================
+[2026-12-30T14:15:29+01:00] EXIT CYCLE 2 — exit action: XBDM magicboot title="System:\dash.xex" directory="System:\"
+==============================================================================
+magicboot title=System:\dash.xex | cmd='magicboot title="System:\\dash.xex" directory="System:\\"' banner='201- connected\r\n'
+    200- OK
+active-title poll after exit request: [{"t_s": 0.04, "running": "\\Device\\Harddisk0\\Partition1\\apps\\aurora\\Aurora.xex", "error": null}, {"t_s": 0.55, "running": null, "error": null}, {"t_s": 1.05, "running": null, "error": null}, {"t_s": 1.68, "running": "\\Device\\Harddisk0\\SystemExtPartition\\20449700\\dash.xex", "error": null}]
+
+==============================================================================
+[2026-12-30T14:15:59+01:00] EXIT CYCLE 2 — official-dashboard phase, 30.0s after exit
+==============================================================================
+xbeinfo running (dashboard phase) | cmd='xbeinfo running' banner='201- connected\r\n'
+    202- multiline response follows
+    timestamp=0x00000000 checksum=0x00000000
+    name="\Device\Harddisk0\SystemExtPartition\20449700\dash.xex"
+    .
+getexecstate (dashboard phase) | cmd='getexecstate' banner='201- connected\r\n'
+    200- start
+consolefeatures (dashboard phase) | cmd='consolefeatures' banner='201- connected\r\n'
+    200- DEBUGGING
+systeminfo (dashboard phase) | cmd='systeminfo' banner='201- connected\r\n'
+    202- multiline response follows
+    HDD=Enabled
+    Type=DevKit
+    Platform=Waternoose System=Falcon
+    BaseKrnl=2.0.1888.0 Krnl=2.0.17559.0 XDK=2.0.21076.11
+    .
+    module: name="xam.xex" base=0x815f0000 size=0x00610000 check=0x004a9c52 timestamp=0x5daa92a1 pdata=0x81653c00 psize=0x0001af38 dllthread=0x00000000 osize=0x005a0200
+    module: name="launch.xex" base=0x91f00000 size=0x0002c000 check=0x0002f1ac timestamp=0x6ae1147b pdata=0x91f05800 psize=0x00000d20 dllthread=0x00000000 osize=0x00034000
+    module: name="AnyTether360.xex" base=0x91580000 size=0x000c1000 check=0x00000000 timestamp=0x00000000 pdata=0x00000000 psize=0x00000000 thread=0x00000000 osize=0x000c1000
+    module: name="AutoDNS.xex" base=0x91d00000 size=0x00008000 check=0x0000cdc2 timestamp=0x6aa051b2 pdata=0x91d01000 psize=0x00000220 dllthread=0x00000000 osize=0x0000a200
+    module: name="xbdm.xex" base=0x91000000 size=0x0001f000 check=0x0001e0bb timestamp=0x4f59f205 pdata=0x91004c00 psize=0x00000818 dllthread=0x00000000 osize=0x00021200
+    module: name="crossx.xex" base=0x91500000 size=0x00004000 check=0x00000000 timestamp=0x00000000 pdata=0x00000000 psize=0x00000000 thread=0x00000000 osize=0x00004000
+    module: name="Nova.xex" base=0x91a00000 size=0x000a5000 check=0x00000000 timestamp=0x5b2ebecb pdata=0x91a0fa00 psize=0x00004a90 dllthread=0x00000000 osize=0x000bb000
+    module: name="dash.xex" base=0x92000000 size=0x01028000 check=0x009ce2c3 timestamp=0x5daa9314 pdata=0x92146000 psize=0x000375f0 thread=0x00000000 osize=0x00bb9800
+plugin module AnyTether360.xex loaded during dashboard phase: True
+official dashboard framebuffer | screenshot ok bytes=3932160 1280x720 raw_sha256=62e4e83ab5f385e9654834e5caba4804814ac66297492c9122d929a6b5175b0c png=cycle2_dashboard.png png_sha256=405d450fafe73e56fab8f5ec7e7804f4eafb9839714f9b10169bab4800e2dfe8
+    header: pitch=0x00001400 width=0x00000500 height=0x000002d0 format=0x18280186 offsetx=0x00000000 offsety=0x00000000, framebuffersize=0x003c0000 sw=0x00000780 sh=0x00000438 colorspace=0x0
+    stats: pixels=921600 unique_colors=22655 non_black_ratio=0.9877 mean_luma=134.5 top=[{'argb': '0xffb9b9b9', 'pixels': 19559}, {'argb': '0xffb7b7b7', 'pixels': 16101}, {'argb': '0xffb5b5b5', 'pixels': 12921}, {'argb': '0xffb3b3b4', 'pixels': 11095}, {'argb': '0x00000000', 'pixels': 10240}]
+XBDM getfile during official dashboard: {"alive_ok": false, "alive_error": "414- access denied", "status_ok": false, "status_error": "414- access denied", "icrash_ok": false, "icrash_error": "414- access denied", "debug_ok": false, "debug_error": "414- access denied", "crossx_ok": false, "crossx_error": "414- access denied"}
+plugin alive via XBDM getfile (dashboard phase): {} sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+plugin status via XBDM getfile (dashboard phase): boot_id=None uptime_s=None state=None stage=None last_cmd=None
+DashLaunch icrash.log (dashboard phase): ok=False sha256=None unchanged=False
+Aurora debug.log (dashboard phase): ok=False bytes=None sha256=None unchanged=False
+crossx.log (dashboard phase): ok=False bytes=None last_line=[] (keeps growing => kernel stayed up)
+port 9999 (Aurora Nova) open during dashboard phase: True
+port 21 (FTP) open during dashboard phase: False
+Nova HTTP probe during dashboard phase: {"path": "/title", "ok": false, "status": 401, "body": "<html>\r\n\t<head>\r\n\t\t<title>Nova</title>\r\n\t</head>\r\n\t<body>\r\n\t<h1>Unauthorized</h1>\r\n\t</body>\r\n</html>\r\n", "error": "HTTP 401"}
+
+==============================================================================
+[2026-12-30T14:16:01+01:00] EXIT CYCLE 2 — return to Aurora: XBDM magicboot title="Hdd:\apps\aurora\Aurora.xex" directory="Hdd:\apps\aurora\"
+==============================================================================
+magicboot title=Aurora | cmd='magicboot title="Hdd:\\apps\\aurora\\Aurora.xex" directory="Hdd:\\apps\\aurora\\"' banner='201- connected\r\n'
+    200- OK
+Aurora active again: True after 1.26s; poll tail: [{"t_s": 0.02, "running": "\\Device\\Harddisk0\\SystemExtPartition\\20449700\\dash.xex", "error": null}, {"t_s": 0.64, "running": null, "error": null}, {"t_s": 1.26, "running": "\\Device\\Harddisk0\\Partition1\\apps\\aurora\\Aurora.xex", "error": null}]
+services back after Aurora relaunch: FTP=7.25s Nova=3.21s
+xbeinfo running (returned to Aurora) | cmd='xbeinfo running' banner='201- connected\r\n'
+    202- multiline response follows
+    timestamp=0x00000000 checksum=0x00000000
+    name="\Device\Harddisk0\Partition1\apps\aurora\Aurora.xex"
+    .
+getexecstate (returned to Aurora) | cmd='getexecstate' banner='201- connected\r\n'
+    200- start
+    module: name="xam.xex" base=0x815f0000 size=0x00610000 check=0x004a9c52 timestamp=0x5daa92a1 pdata=0x81653c00 psize=0x0001af38 dllthread=0x00000000 osize=0x005a0200
+    module: name="launch.xex" base=0x91f00000 size=0x0002c000 check=0x0002f1ac timestamp=0x6ae1147b pdata=0x91f05800 psize=0x00000d20 dllthread=0x00000000 osize=0x00034000
+    module: name="AnyTether360.xex" base=0x91580000 size=0x000c1000 check=0x00000000 timestamp=0x00000000 pdata=0x00000000 psize=0x00000000 thread=0x00000000 osize=0x000c1000
+    module: name="AutoDNS.xex" base=0x91d00000 size=0x00008000 check=0x0000cdc2 timestamp=0x6aa051b2 pdata=0x91d01000 psize=0x00000220 dllthread=0x00000000 osize=0x0000a200
+    module: name="xbdm.xex" base=0x91000000 size=0x0001f000 check=0x0001e0bb timestamp=0x4f59f205 pdata=0x91004c00 psize=0x00000818 dllthread=0x00000000 osize=0x00021200
+    module: name="crossx.xex" base=0x91500000 size=0x00004000 check=0x00000000 timestamp=0x00000000 pdata=0x00000000 psize=0x00000000 thread=0x00000000 osize=0x00004000
+    module: name="Nova.xex" base=0x91a00000 size=0x000a5000 check=0x00000000 timestamp=0x5b2ebecb pdata=0x91a0fa00 psize=0x00004a90 dllthread=0x00000000 osize=0x000bb000
+    module: name="Aurora.xex" base=0x82000000 size=0x00bf0000 check=0x00c21ddf timestamp=0x618c3f6a pdata=0x821bde00 psize=0x000452e8 thread=0x00000000 osize=0x00d47e00
+Aurora framebuffer after return | screenshot ok bytes=3932160 1280x720 raw_sha256=bb7ac06e84fd9479b20054c72d1c60bd52b20a83c3946f943038172349360d7a png=cycle2_aurora_return.png png_sha256=783ea51078fe5e21d76d38f232d45199c0d0dd2ee59daf11db0beaf9dd280a22
+    header: pitch=0x00001400 width=0x00000500 height=0x000002d0 format=0x18280186 offsetx=0x00000000 offsety=0x00000000, framebuffersize=0x003c0000 sw=0x00000780 sh=0x00000438 colorspace=0x0
+    stats: pixels=921600 unique_colors=1309 non_black_ratio=0.9889 mean_luma=73.77 top=[{'argb': '0xff444444', 'pixels': 856161}, {'argb': '0xff33e4a8', 'pixels': 25425}, {'argb': '0x00000000', 'pixels': 10240}, {'argb': '0xffffffff', 'pixels': 5944}, {'argb': '0xffaaaaaa', 'pixels': 604}]
+nova GET /title (returned to Aurora) | GET /title status=200 error=None
+    {"path":"\\Device\\Harddisk0\\Partition1\\apps\\aurora\\Aurora.xex","titleid":"0x00000000","mediaid":"0x00000000","disc":{"current":0,"count":0},"tuver":0,"version":{"base":"0x00000000","current":"0x00000000"},"resolution":{"width":1280,"height":720}}
+nova GET /plugin (returned to Aurora) | GET /plugin status=200 error=None
+    {"version":{"number":{"major":0,"minor":7,"build":1622,"type":2},"api":3},"path":{"root":"\\Device\\Harddisk0\\Partition1\\apps\\aurora\\Plugins","user":"\\Device\\Harddisk0\\Partition1\\apps\\aurora\\Plugins\\UserData","web":"\\Device\\Harddisk0\\Partition1\\apps\\aurora\\Plugins\\WebRoot","launcher":"\\Device\\Harddisk0\\Partition1\\apps\\aurora\\Aurora.xex"},"features":{"multidisc":1,"trainers":0,"systemlink":1,"gamepad":1,"achievements":1,"threads":1,"httpdaemon":1,"debugger":1,"network":0}}
+plugin alive (after return): {'heartbeat': 2480, 'present': 0, 'ns_stage': 2, 'ns_state': 3, 'active': 0, 'verified': 0, 'reverted': 0} sha256=38eee5ffd7d10cf4861e3ecc18b206116ae4cefdd4aa3fc1fea2493175489cc7
+plugin status (after return): boot_id=273457760 uptime_s=633 state=no_phone stage=2 forwarding_active=0
+DashLaunch icrash.log after return: sha256=c9fd10ed874834ce22325b3ad493b69eae5f893e2b965a1be1721bc47e5c4643 unchanged_from_pre=True
+launch.ini after return: sha256=f1339af86c457413adb025dc468ef1af3a27aa6ba16fe91e17fecd108af4857d unchanged_from_pre=True
+Aurora debug.log after return (FTP RETR): ok=True bytes=44719 sha256=b57c752a219b759eaa35caa4c5cc5aa087f0b9d06b8dd174b7fc2fee0870c6cc restarted=True info={'logger_initialized': '14:15:59.076', 'dash_version': {'time': '14:16:00.776', 'message': 'Dash version: 0.7b Rev1655'}, 'first_line': '14:15:59.035 Failed to load game:\\\\Plugins\\\\NetDbgDll.xex'}
+crossx.log (after return): bytes=2186 last_line=['alive 12 min'] grew_during_dashboard=False
+
+==============================================================================
+[2026-12-30T14:16:11+01:00] EXIT CYCLE 2 — verdict
+==============================================================================
+  exit_request_accepted: True
+  aurora_left: True
+  official_dashboard_xex_active: True
+  dashboard_framebuffer_non_black: True
+  plugin_module_resident_during_dashboard: True
+  plugin_heartbeat_advanced_across_dashboard: True
+  kernel_boot_unchanged_title_level_transition: True
+  no_new_crash_log: True
+  aurora_relaunched: True
+  returned_to_aurora: True
+  aurora_renders_after_return: True
+  launch_ini_unchanged: True
+  verdict: ok
+  evidence notes:
+    - Active title, module list and framebuffer are captured during the dashboard phase via XBDM (xbeinfo running, modules, screenshot) after a 30 s wait.
+    - XBDM getfile returned 414- access denied while the official dashboard was the active title (recorded in dash_getfile); therefore plugin heartbeat/status, icrash.log and crossx.log are read via XBDM immediately before the exit and after Aurora has returned, and the same boot_id plus the monotonically advanced heartbeat span the dashboard interval.
+    - Aurora's debug.log is locked while Aurora runs (XBDM getfile 414); it is fetched over Aurora's FTP server before the exit and again after Aurora has returned, and its Logger initialized timestamp is compared with exit_time to verify that Aurora restarted.
+    - Aurora Nova HTTP port 9999 was probed during the dashboard phase; result is recorded in dash_nova_probe (informational, not a pass condition).
+  physical controller input during dashboard: NOT OBSERVED (remote session; no physical controller/display access; XBDM on this console exposes no gamepad read or injection command). Official dashboard presence is evidenced by XBDM active title, loaded modules, framebuffer statistics and the post-return kernel-continuity facts.

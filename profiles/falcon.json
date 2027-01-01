@@ -1,0 +1,71 @@
+{
+  "board": "falcon",
+  "display_name": "Falcon",
+  "form_factor": "phat",
+  "facts": {
+    "internal_storage": {
+      "value": "16MB NAND (retail; 64MB dev)",
+      "source": "XenonLibrary Falcon, https://web.archive.org/web/20250112095904/https://xenonlibrary.com/wiki/Falcon (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "usb_ports": {
+      "value": 3,
+      "source": "Wikipedia Xbox 360 technical specifications, Connectivity to accessories, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "network": {
+      "value": "10/100 Ethernet; no built-in Wi-Fi; optional USB wireless adapter",
+      "source": "Wikipedia Xbox 360 technical specifications, Networking and Connectivity to accessories, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "memory_mb": {
+      "value": 512,
+      "source": "Wikipedia Xbox 360 technical specifications; XenonLibrary Falcon specifications, https://web.archive.org/web/20250112095904/https://xenonlibrary.com/wiki/Falcon (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "wifi_builtin": {
+      "value": false,
+      "source": "Wikipedia Xbox 360 technical specifications, Networking, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "ethernet": {
+      "value": true,
+      "source": "Wikipedia Xbox 360 technical specifications, Networking, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "memory_card_slots": {
+      "value": 2,
+      "source": "Wikipedia Xbox 360 technical specifications, Connectivity to accessories, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "hdmi": {
+      "value": true,
+      "source": "Wikipedia Xbox 360 technical specifications, List of revisions; XenonLibrary Falcon, https://web.archive.org/web/20250112095904/https://xenonlibrary.com/wiki/Falcon (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "power_supply_w": {
+      "value": 175,
+      "source": "Wikipedia Xbox 360 technical specifications, List of revisions; XenonLibrary Falcon, https://web.archive.org/web/20250112095904/https://xenonlibrary.com/wiki/Falcon (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "dashboard_exit_clean": {
+      "value": true,
+      "source": "Recorded Falcon console case calibration/console-case-20261230/case.json (id falcon-console-20261230, 3/3 clean title-level dashboard exits, hash-bound exit logs; recorded 2026-12-30)",
+      "confidence": "verified",
+      "scope": "one Falcon console (kernel 2.0.17559.0, PeerSlop, Aurora 0.7b build 1622): 3 title-level exits to the official dashboard (30 s each, plugins resident) and clean return to Aurora, with DashLaunch Default temporarily blanked so dash.xex was not redirected back to Aurora (original launch.ini restored byte-for-byte)"
+    }
+  },
+  "quirks": [],
+  "kernels_tested": [
+    "2.0.17559.0"
+  ],
+  "dashboards": [
+    "Aurora 0.7b build 1622"
+  ],
+  "calibration": {
+    "status": "calibrated",
+    "note": "calibrated from 1 recorded Falcon console case (2026-12-30): 3/3 clean dashboard exits + FTP-over-Ethernet; other boundaries remain simulated",
+    "evidence": "calibration/console-case-20261230/case.json sha256 7c5a697cc1d6d2ae56d27a9c43fe3464f027aecc5232393b8848d86dd87007c6; xex sha256 b31ade5b7a234823239e07df069885f132f2730d698c12de642150b435a52332; packet zip sha256 1c601c8e6624e13fa696543161d056275c525df07d18d2259179553734c73ce2; redacted run log sha256 6402ce720b5f7494fc1f7958e298f2257e1a888646c1d41af9b35dc0790a52b0; exit logs 46f2b330..., 71da3268..., db4bc2eb...; see docs/calibration.md"
+  },
+  "notes": "Reference profile: Omar's Falcon, kernel 2.0.17559.0, PeerSlop softmod, Aurora 0.7b build 1622. Calibrated against one real recorded console case (2026-12-30, calibration/console-case-20261230/): fact dashboard_exit_clean=true rests on 3/3 clean title-level dashboard exits recorded in that session; kernels_tested and dashboards list what that case covered. All other boundaries (plugin-visible storage paths, USB power/enumeration timing, dashboard exit during plugin activity, repeated load/unload) are not documented by the cited sources and stay UNKNOWN; the matrix remains simulated, not console evidence."
+}

@@ -1,0 +1,7 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Downloaded on first run / generated locally
+.runtime/
+xenotest-report.*

@@ -1,0 +1,56 @@
+{
+  "board": "opus",
+  "display_name": "Opus",
+  "form_factor": "phat",
+  "facts": {
+    "internal_storage": {
+      "value": "16MB NAND (Falcon board converted in Microsoft's repair program)",
+      "source": "Wikipedia Xbox 360 technical specifications, List of revisions; XenonLibrary Falcon (Opus section), https://web.archive.org/web/20250112095904/https://xenonlibrary.com/wiki/Falcon (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "usb_ports": {
+      "value": 3,
+      "source": "Wikipedia Xbox 360 technical specifications, Connectivity to accessories (original casing), https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "network": {
+      "value": "10/100 Ethernet; no built-in Wi-Fi; optional USB wireless adapter",
+      "source": "Wikipedia Xbox 360 technical specifications, Networking and Connectivity to accessories, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "memory_mb": {
+      "value": 512,
+      "source": "Wikipedia Xbox 360 technical specifications; XenonLibrary Falcon (Opus section), https://web.archive.org/web/20250112095904/https://xenonlibrary.com/wiki/Falcon (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "wifi_builtin": {
+      "value": false,
+      "source": "Wikipedia Xbox 360 technical specifications, Networking, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "ethernet": {
+      "value": true,
+      "source": "Wikipedia Xbox 360 technical specifications, Networking, https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "memory_card_slots": {
+      "value": 2,
+      "source": "Wikipedia Xbox 360 technical specifications, Connectivity to accessories (original casing), https://en.wikipedia.org/wiki/Xbox_360_technical_specifications (accessed 2026-12-30)",
+      "confidence": "documented"
+    },
+    "hdmi": {
+      "value": false,
+      "source": "Wikipedia Xbox 360 technical specifications, List of revisions; XenonLibrary Falcon (Opus section: HDMI removed, custom A/V port), https://web.archive.org/web/20250112095904/https://xenonlibrary.com/wiki/Falcon (accessed 2026-12-30)",
+      "confidence": "verified"
+    },
+    "power_supply_w": {
+      "value": 175,
+      "source": "Wikipedia Xbox 360 technical specifications, List of revisions; XenonLibrary Falcon (Opus section), https://web.archive.org/web/20250112095904/https://xenonlibrary.com/wiki/Falcon (accessed 2026-12-30)",
+      "confidence": "verified"
+    }
+  },
+  "quirks": [],
+  "kernels_tested": [],
+  "dashboards": [],
+  "notes": "Opus is Microsoft's repair/refurbishment project: a 65nm Falcon board fitted into an original Xenon casing with the HDMI port removed and a custom A/V port, 90nm revised Rhea GPU, 175W supply, 16MB NAND. It was not a new retail design; the July 2008 date is reported from one source only. Opus is included because the instruction lists it; v5 PROFILE_SCHEMA and reports.py omit it. Plugin-visible storage paths, USB timing/power and dashboard-exit behaviour are not sourced and stay UNKNOWN. No real user report/log has been collected: uncalibrated — simulated from documented facts only."
+}

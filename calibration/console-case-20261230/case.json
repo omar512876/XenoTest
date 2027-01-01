@@ -1,0 +1,76 @@
+{
+  "cases": [
+    {
+      "id": "falcon-console-20261230",
+      "title": "Omar's Falcon (kernel 2.0.17559.0, PeerSlop, Aurora 0.7b build 1622): 3/3 clean official-dashboard exits + FTP-over-Ethernet bench, recorded 2026-12-30",
+      "conditions": {
+        "dashlaunch_default": "launch.ini Default was temporarily blanked for this recorded session so DashLaunch would not redirect dash.xex back to Aurora; original launch.ini restored byte-for-byte and reboot back to Aurora verified afterwards (see packet: launch.ini.original + restore_log.txt; docs/calibration.md)",
+        "launch_ini_during_session_sha256": "f1339af86c457413adb025dc468ef1af3a27aa6ba16fe91e17fecd108af4857d",
+        "launch_ini_original_sha256": "d00b704c30a1cd1336b2438a9a73af428f9edc79d2ed218371a51d0636d78434",
+        "physical_controller_input": "not observed (remote session; no physical controller/display access)",
+        "xbdm_getfile_during_official_dashboard": "414- access denied while dash.xex was the active title; recorded in every exit log. Plugin heartbeat/status and crash log were read via XBDM before the exit and after Aurora returned, with the same boot_id across the cycle",
+        "framebuffer_decode": "XBDM screenshots are raw Xenos 32-bpp tiled framebuffers; decoded post-session with decode_framebuffer.py (decoded PNG SHA-256s recorded in docs/calibration.md; PNGs stay in the temp session folder and are not part of evidence/)"
+      },
+      "evidence": {
+        "evidence_level": "console",
+        "zip_hash": "1c601c8e6624e13fa696543161d056275c525df07d18d2259179553734c73ce2",
+        "xex_hash": "b31ade5b7a234823239e07df069885f132f2730d698c12de642150b435a52332",
+        "stage": "dashboard_exit",
+        "guide": "not_touched",
+        "phone_surface": "not_observed",
+        "console_surface": "observed",
+        "dashboard_surface": "observed",
+        "time": "2026-12-30T14:14:37+01:00",
+        "log_ref": "evidence/6402ce720b5f7494fc1f7958e298f2257e1a888646c1d41af9b35dc0790a52b0.log",
+        "log_sha256": "6402ce720b5f7494fc1f7958e298f2257e1a888646c1d41af9b35dc0790a52b0"
+      },
+      "profile": {
+        "board": "falcon",
+        "source": "host-run",
+        "dashboard": "Aurora 0.7b build 1622",
+        "kernel_version": "2.0.17559.0",
+        "mod": "PeerSlop",
+        "transfer": {
+          "method": "ftp",
+          "medium": "ethernet",
+          "throughput_kbps": 54684.9,
+          "direction": "console_to_pc (FTP RETR), median of 3 x 4 MiB samples",
+          "samples_kbps": [
+            54684.9,
+            53048.1,
+            59258.4
+          ],
+          "upload_kbps": 51375.9,
+          "bytes": 4194304,
+          "sha256_all_match": true,
+          "remote_file_deleted": true,
+          "path_note": "console is on wired Ethernet (no phone tethering; plugin state=no_phone); the PC reached it over WiFi (route via WiFi [redacted-ip], PC Ethernet adapter disconnected) - see session log PHASE 0/1"
+        },
+        "observed_scenarios": {},
+        "dashboard_exits": [
+          {
+            "time": "2026-12-30T14:14:47+01:00",
+            "result": "ok",
+            "xex_sha256": "b31ade5b7a234823239e07df069885f132f2730d698c12de642150b435a52332",
+            "log_ref": "evidence/46f2b33089113563652240933b5c768a8ed89a04f7276499595a20a723656d21.log",
+            "log_sha256": "46f2b33089113563652240933b5c768a8ed89a04f7276499595a20a723656d21"
+          },
+          {
+            "time": "2026-12-30T14:15:29+01:00",
+            "result": "ok",
+            "xex_sha256": "b31ade5b7a234823239e07df069885f132f2730d698c12de642150b435a52332",
+            "log_ref": "evidence/71da32684042be67f168a983b9527d15b9cfea51134d635622f4d1db6ca36664.log",
+            "log_sha256": "71da32684042be67f168a983b9527d15b9cfea51134d635622f4d1db6ca36664"
+          },
+          {
+            "time": "2026-12-30T14:16:13+01:00",
+            "result": "ok",
+            "xex_sha256": "b31ade5b7a234823239e07df069885f132f2730d698c12de642150b435a52332",
+            "log_ref": "evidence/db4bc2eb8e1a9dc4f4426c607c401146fd539847d532bc62e557a8176249ea38.log",
+            "log_sha256": "db4bc2eb8e1a9dc4f4426c607c401146fd539847d532bc62e557a8176249ea38"
+          }
+        ]
+      }
+    }
+  ]
+}
