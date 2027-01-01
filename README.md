@@ -26,7 +26,7 @@ Linux or macOS:
 python3 xenotest.py
 ```
 
-One command opens the full UI. If it cannot start, it falls back to the plain command line.
+If it cannot start, it falls back to the plain command line.
 
 ```bash
 python xenotest.py --plain --candidate build.xex --profiles all --json
